@@ -78,14 +78,11 @@ body.locked{overflow:hidden;height:100vh;height:100svh}
 section.art,section.panelsec{margin-top:0;-webkit-mask-image:none;mask-image:none}
 #gmap~a span{display:none}
 .map{height:auto;aspect-ratio:500/525;max-width:360px}
-#site-watermark{position:fixed;inset:0;width:100%;height:100%;object-fit:fill;pointer-events:none;user-select:none;z-index:20}
 #music-toggle{position:fixed;right:16px;bottom:18px;z-index:21;background:#fdfcfaeF;color:#556a0d;border:1px solid #c9a24a;box-shadow:0 4px 18px #4a520f22;padding:10px 16px;font-size:13px;backdrop-filter:blur(8px)}
 #music-toggle:focus-visible{outline:2px solid #8a5a0c;outline-offset:3px}
 </style>
 </head>
 <body class="locked">
-<!-- Repeating designer watermark overlay -->
-<img id="site-watermark" src="watermark.png" alt="" aria-hidden="true">
 <!-- Background song starts after the guest opens the invitation (browser autoplay policy). -->
 <audio id="wedding-song" src="song.m4a" preload="auto" loop></audio>
 <button id="music-toggle" type="button" aria-label="Pause wedding music" aria-pressed="true">♫ Music on</button>
